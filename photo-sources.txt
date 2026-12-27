@@ -1,0 +1,10 @@
+Какие фото из вашего архива использованы:
+img/hero-night.webp <- photos/6.webp
+img/foam.webp <- photos/25.webp
+img/inside-bay.webp <- photos/21.webp
+img/facade-signs.webp <- photos/18.webp
+img/water.webp <- photos/19.webp
+img/evening.webp <- photos/29.webp
+img/day-panorama.webp <- photos/1.webp
+img/foam-mirror.webp <- photos/32.webp
+img/red-car.webp <- photos/17.webp
